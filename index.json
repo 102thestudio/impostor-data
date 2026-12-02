@@ -1,9 +1,9 @@
 {
   "notification": {
-    "mensaje": null,
+    "mensaje": "Bienvenido a la versión 2.0 de la ahora llamada 102Party",
     "tipo": "popup",
-    "version_min": "1.2.8",
-    "expira": "2026-04-06"
+    "version_min": "2.0",
+    "expira": "2026-12-12"
   },
   "categories": [
     { "id": "basicos", "name": "Básicos" },
