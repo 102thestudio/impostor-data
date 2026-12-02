@@ -1,0 +1,938 @@
+[
+  {
+    "word": "Turrón",
+    "hints": [
+      "Dulce",
+      "Almendra",
+      "Bandeja"
+    ],
+    "impostorWords": [
+      "Polvorón",
+      "Mazapán",
+      "Mantecado"
+    ]
+  },
+  {
+    "word": "Polvorón",
+    "hints": [
+      "Dulce",
+      "Harina",
+      "Papel"
+    ],
+    "impostorWords": [
+      "Mantecado",
+      "Turrón",
+      "Mazapán"
+    ]
+  },
+  {
+    "word": "Mantecado",
+    "hints": [
+      "Dulce",
+      "Horno",
+      "Bandeja"
+    ],
+    "impostorWords": [
+      "Polvorón",
+      "Turrón",
+      "Rosco de vino"
+    ]
+  },
+  {
+    "word": "Mazapán",
+    "hints": [
+      "Dulce",
+      "Almendra",
+      "Figuras"
+    ],
+    "impostorWords": [
+      "Turrón",
+      "Polvorón",
+      "Panettone"
+    ]
+  },
+  {
+    "word": "Roscón de Reyes",
+    "hints": [
+      "Dulce",
+      "Enero",
+      "Sorpresa"
+    ],
+    "impostorWords": [
+      "Panettone",
+      "Turrón",
+      "Tarta"
+    ]
+  },
+  {
+    "word": "Panettone",
+    "hints": [
+      "Dulce",
+      "Esponjoso",
+      "Caja"
+    ],
+    "impostorWords": [
+      "Roscón de Reyes",
+      "Bizcocho",
+      "Mazapán"
+    ]
+  },
+  {
+    "word": "Peladillas",
+    "hints": [
+      "Dulce",
+      "Blanco",
+      "Duro"
+    ],
+    "impostorWords": [
+      "Turrón",
+      "Polvorón",
+      "Caramelos"
+    ]
+  },
+  {
+    "word": "Cava",
+    "hints": [
+      "Brindis",
+      "Burbujas",
+      "Copa"
+    ],
+    "impostorWords": [
+      "Champán",
+      "Sidra",
+      "Vino"
+    ]
+  },
+  {
+    "word": "Champán",
+    "hints": [
+      "Brindis",
+      "Burbujas",
+      "Fiesta"
+    ],
+    "impostorWords": [
+      "Cava",
+      "Sidra",
+      "Vino"
+    ]
+  },
+  {
+    "word": "Sidra",
+    "hints": [
+      "Manzana",
+      "Brindis",
+      "Burbujas"
+    ],
+    "impostorWords": [
+      "Cava",
+      "Champán",
+      "Cerveza"
+    ]
+  },
+  {
+    "word": "Langostinos",
+    "hints": [
+      "Cena",
+      "Marisco",
+      "Pelar"
+    ],
+    "impostorWords": [
+      "Gambas",
+      "Cigalas",
+      "Percebes"
+    ]
+  },
+  {
+    "word": "Cordero asado",
+    "hints": [
+      "Cena",
+      "Horno",
+      "Carne"
+    ],
+    "impostorWords": [
+      "Cochinillo",
+      "Pavo relleno",
+      "Besugo"
+    ]
+  },
+  {
+    "word": "Pavo relleno",
+    "hints": [
+      "Cena",
+      "Horno",
+      "Grande"
+    ],
+    "impostorWords": [
+      "Cordero asado",
+      "Cochinillo",
+      "Pollo asado"
+    ]
+  },
+  {
+    "word": "Jamón ibérico",
+    "hints": [
+      "Cena",
+      "Cortar",
+      "Plato"
+    ],
+    "impostorWords": [
+      "Queso curado",
+      "Lomo embuchado",
+      "Langostinos"
+    ]
+  },
+  {
+    "word": "Doce uvas",
+    "hints": [
+      "Nochevieja",
+      "Suerte",
+      "Comer"
+    ],
+    "impostorWords": [
+      "Campanadas",
+      "Cotillón",
+      "Cava"
+    ]
+  },
+  {
+    "word": "Chocolate con churros",
+    "hints": [
+      "Mañana",
+      "Caliente",
+      "Año Nuevo"
+    ],
+    "impostorWords": [
+      "Roscón de Reyes",
+      "Café con leche",
+      "Porras"
+    ]
+  },
+  {
+    "word": "Papá Noel",
+    "hints": [
+      "Regalos",
+      "Barba",
+      "Rojo"
+    ],
+    "impostorWords": [
+      "Reyes Magos",
+      "Olentzero",
+      "Elfo"
+    ]
+  },
+  {
+    "word": "Reyes Magos",
+    "hints": [
+      "Regalos",
+      "Enero",
+      "Tres"
+    ],
+    "impostorWords": [
+      "Papá Noel",
+      "Paje Real",
+      "Olentzero"
+    ]
+  },
+  {
+    "word": "Melchor",
+    "hints": [
+      "Rey",
+      "Barba",
+      "Oro"
+    ],
+    "impostorWords": [
+      "Gaspar",
+      "Baltasar",
+      "Papá Noel"
+    ]
+  },
+  {
+    "word": "Gaspar",
+    "hints": [
+      "Rey",
+      "Incienso",
+      "Cabalgata"
+    ],
+    "impostorWords": [
+      "Melchor",
+      "Baltasar",
+      "Paje Real"
+    ]
+  },
+  {
+    "word": "Baltasar",
+    "hints": [
+      "Rey",
+      "Mirra",
+      "Cabalgata"
+    ],
+    "impostorWords": [
+      "Melchor",
+      "Gaspar",
+      "Paje Real"
+    ]
+  },
+  {
+    "word": "Olentzero",
+    "hints": [
+      "Regalos",
+      "Carbón",
+      "Norte"
+    ],
+    "impostorWords": [
+      "Papá Noel",
+      "Tió de Nadal",
+      "Reyes Magos"
+    ]
+  },
+  {
+    "word": "Tió de Nadal",
+    "hints": [
+      "Tronco",
+      "Manta",
+      "Regalos"
+    ],
+    "impostorWords": [
+      "Caganer",
+      "Olentzero",
+      "Árbol de Navidad"
+    ]
+  },
+  {
+    "word": "Caganer",
+    "hints": [
+      "Belén",
+      "Figura",
+      "Escondido"
+    ],
+    "impostorWords": [
+      "Pastor",
+      "Tió de Nadal",
+      "Rey Mago"
+    ]
+  },
+  {
+    "word": "Elfo",
+    "hints": [
+      "Ayudante",
+      "Taller",
+      "Orejas"
+    ],
+    "impostorWords": [
+      "Paje Real",
+      "Duende",
+      "Reno"
+    ]
+  },
+  {
+    "word": "Reno",
+    "hints": [
+      "Animal",
+      "Trineo",
+      "Cuernos"
+    ],
+    "impostorWords": [
+      "Camello",
+      "Burro",
+      "Ciervo"
+    ]
+  },
+  {
+    "word": "Camello",
+    "hints": [
+      "Animal",
+      "Reyes",
+      "Desierto"
+    ],
+    "impostorWords": [
+      "Reno",
+      "Caballo",
+      "Dromedario"
+    ]
+  },
+  {
+    "word": "Grinch",
+    "hints": [
+      "Verde",
+      "Gruñón",
+      "Odio"
+    ],
+    "impostorWords": [
+      "Scrooge",
+      "Papá Noel",
+      "Duende"
+    ]
+  },
+  {
+    "word": "Niño Jesús",
+    "hints": [
+      "Belén",
+      "Pesebre",
+      "Nochebuena"
+    ],
+    "impostorWords": [
+      "Virgen María",
+      "San José",
+      "Ángel"
+    ]
+  },
+  {
+    "word": "Nochebuena",
+    "hints": [
+      "Diciembre",
+      "Cena",
+      "Familia"
+    ],
+    "impostorWords": [
+      "Nochevieja",
+      "Navidad",
+      "Noche de Reyes"
+    ]
+  },
+  {
+    "word": "Nochevieja",
+    "hints": [
+      "Diciembre",
+      "Fiesta",
+      "Último"
+    ],
+    "impostorWords": [
+      "Nochebuena",
+      "Año Nuevo",
+      "Campanadas"
+    ]
+  },
+  {
+    "word": "Día de Reyes",
+    "hints": [
+      "Enero",
+      "Regalos",
+      "Mañana"
+    ],
+    "impostorWords": [
+      "Navidad",
+      "Cabalgata",
+      "Papá Noel"
+    ]
+  },
+  {
+    "word": "Santos Inocentes",
+    "hints": [
+      "Bromas",
+      "Diciembre",
+      "Muñeco"
+    ],
+    "impostorWords": [
+      "Carnaval",
+      "Nochevieja",
+      "Halloween"
+    ]
+  },
+  {
+    "word": "Lotería de Navidad",
+    "hints": [
+      "Sorteo",
+      "Diciembre",
+      "Décimo"
+    ],
+    "impostorWords": [
+      "El Niño",
+      "Bingo",
+      "Once"
+    ]
+  },
+  {
+    "word": "El Gordo",
+    "hints": [
+      "Premio",
+      "Lotería",
+      "Millones"
+    ],
+    "impostorWords": [
+      "Pedrea",
+      "Décimo",
+      "El Niño"
+    ]
+  },
+  {
+    "word": "Niños de San Ildefonso",
+    "hints": [
+      "Cantar",
+      "Bombo",
+      "Sorteo"
+    ],
+    "impostorWords": [
+      "Lotería de Navidad",
+      "Coro",
+      "Villancicos"
+    ]
+  },
+  {
+    "word": "Cabalgata",
+    "hints": [
+      "Carrozas",
+      "Caramelos",
+      "Calle"
+    ],
+    "impostorWords": [
+      "Procesión",
+      "Desfile",
+      "Pasacalles"
+    ]
+  },
+  {
+    "word": "Campanadas",
+    "hints": [
+      "Reloj",
+      "Televisión",
+      "Medianoche"
+    ],
+    "impostorWords": [
+      "Doce uvas",
+      "Fuegos artificiales",
+      "Cotillón"
+    ]
+  },
+  {
+    "word": "Puerta del Sol",
+    "hints": [
+      "Madrid",
+      "Reloj",
+      "Nochevieja"
+    ],
+    "impostorWords": [
+      "Plaza Mayor",
+      "Campanadas",
+      "Times Square"
+    ]
+  },
+  {
+    "word": "Misa del Gallo",
+    "hints": [
+      "Iglesia",
+      "Medianoche",
+      "Nochebuena"
+    ],
+    "impostorWords": [
+      "Villancicos",
+      "Belén",
+      "Procesión"
+    ]
+  },
+  {
+    "word": "Discurso del Rey",
+    "hints": [
+      "Televisión",
+      "Nochebuena",
+      "Noche"
+    ],
+    "impostorWords": [
+      "Campanadas",
+      "Telediario",
+      "Mensaje"
+    ]
+  },
+  {
+    "word": "Árbol de Navidad",
+    "hints": [
+      "Salón",
+      "Verde",
+      "Decorar"
+    ],
+    "impostorWords": [
+      "Belén",
+      "Corona navideña",
+      "Acebo"
+    ]
+  },
+  {
+    "word": "Belén",
+    "hints": [
+      "Figuras",
+      "Musgo",
+      "Portal"
+    ],
+    "impostorWords": [
+      "Árbol de Navidad",
+      "Pesebre",
+      "Maqueta"
+    ]
+  },
+  {
+    "word": "Portal de Belén",
+    "hints": [
+      "Establo",
+      "Estrella",
+      "Nacimiento"
+    ],
+    "impostorWords": [
+      "Belén",
+      "Árbol de Navidad",
+      "Iglesia"
+    ]
+  },
+  {
+    "word": "Luces de Navidad",
+    "hints": [
+      "Colores",
+      "Calle",
+      "Encender"
+    ],
+    "impostorWords": [
+      "Guirnalda",
+      "Velas",
+      "Fuegos artificiales"
+    ]
+  },
+  {
+    "word": "Bola de Navidad",
+    "hints": [
+      "Colgar",
+      "Redonda",
+      "Árbol"
+    ],
+    "impostorWords": [
+      "Estrella",
+      "Guirnalda",
+      "Campana"
+    ]
+  },
+  {
+    "word": "Estrella de Belén",
+    "hints": [
+      "Punta",
+      "Guiar",
+      "Brillar"
+    ],
+    "impostorWords": [
+      "Bola de Navidad",
+      "Ángel",
+      "Luna"
+    ]
+  },
+  {
+    "word": "Espumillón",
+    "hints": [
+      "Brillante",
+      "Tira",
+      "Enrollar"
+    ],
+    "impostorWords": [
+      "Guirnalda",
+      "Serpentina",
+      "Confeti"
+    ]
+  },
+  {
+    "word": "Muérdago",
+    "hints": [
+      "Planta",
+      "Colgar",
+      "Beso"
+    ],
+    "impostorWords": [
+      "Acebo",
+      "Flor de Pascua",
+      "Musgo"
+    ]
+  },
+  {
+    "word": "Flor de Pascua",
+    "hints": [
+      "Planta",
+      "Roja",
+      "Maceta"
+    ],
+    "impostorWords": [
+      "Muérdago",
+      "Acebo",
+      "Rosa"
+    ]
+  },
+  {
+    "word": "Calcetín navideño",
+    "hints": [
+      "Chimenea",
+      "Colgar",
+      "Regalos"
+    ],
+    "impostorWords": [
+      "Gorro de Papá Noel",
+      "Guante",
+      "Saco"
+    ]
+  },
+  {
+    "word": "Calendario de Adviento",
+    "hints": [
+      "Días",
+      "Ventanas",
+      "Cuenta atrás"
+    ],
+    "impostorWords": [
+      "Agenda",
+      "Caja de bombones",
+      "Regalo"
+    ]
+  },
+  {
+    "word": "Corona navideña",
+    "hints": [
+      "Puerta",
+      "Redonda",
+      "Ramas"
+    ],
+    "impostorWords": [
+      "Guirnalda",
+      "Árbol de Navidad",
+      "Centro de mesa"
+    ]
+  },
+  {
+    "word": "Carbón dulce",
+    "hints": [
+      "Negro",
+      "Portarse mal",
+      "Azúcar"
+    ],
+    "impostorWords": [
+      "Regaliz",
+      "Turrón",
+      "Polvorón"
+    ]
+  },
+  {
+    "word": "Zambomba",
+    "hints": [
+      "Instrumento",
+      "Villancicos",
+      "Frotar"
+    ],
+    "impostorWords": [
+      "Pandereta",
+      "Botella de anís",
+      "Tambor"
+    ]
+  },
+  {
+    "word": "Pandereta",
+    "hints": [
+      "Instrumento",
+      "Agitar",
+      "Villancicos"
+    ],
+    "impostorWords": [
+      "Zambomba",
+      "Castanuelas",
+      "Maracas"
+    ]
+  },
+  {
+    "word": "Villancico",
+    "hints": [
+      "Cantar",
+      "Música",
+      "Tradición"
+    ],
+    "impostorWords": [
+      "Canción",
+      "Poema",
+      "Coro"
+    ]
+  },
+  {
+    "word": "Cotillón",
+    "hints": [
+      "Bolsa",
+      "Fiesta",
+      "Nochevieja"
+    ],
+    "impostorWords": [
+      "Confeti",
+      "Matasuegras",
+      "Disfraz"
+    ]
+  },
+  {
+    "word": "Matasuegras",
+    "hints": [
+      "Soplar",
+      "Ruido",
+      "Fiesta"
+    ],
+    "impostorWords": [
+      "Trompeta",
+      "Silbato",
+      "Cotillón"
+    ]
+  },
+  {
+    "word": "Bengala",
+    "hints": [
+      "Chispas",
+      "Fuego",
+      "Mano"
+    ],
+    "impostorWords": [
+      "Petardo",
+      "Vela",
+      "Cohete"
+    ]
+  },
+  {
+    "word": "Ropa interior roja",
+    "hints": [
+      "Nochevieja",
+      "Suerte",
+      "Estrenar"
+    ],
+    "impostorWords": [
+      "Doce uvas",
+      "Anillo en la copa",
+      "Vestido de gala"
+    ]
+  },
+  {
+    "word": "Amigo invisible",
+    "hints": [
+      "Sorteo",
+      "Regalo",
+      "Secreto"
+    ],
+    "impostorWords": [
+      "Intercambio",
+      "Carta a los Reyes",
+      "Lotería"
+    ]
+  },
+  {
+    "word": "Carta a los Reyes",
+    "hints": [
+      "Escribir",
+      "Deseos",
+      "Buzón"
+    ],
+    "impostorWords": [
+      "Postal navideña",
+      "Lista de deseos",
+      "Carta a Papá Noel"
+    ]
+  },
+  {
+    "word": "Jersey navideño",
+    "hints": [
+      "Ropa",
+      "Reno",
+      "Feo"
+    ],
+    "impostorWords": [
+      "Bufanda",
+      "Gorro de Papá Noel",
+      "Pijama"
+    ]
+  },
+  {
+    "word": "Gorro de Papá Noel",
+    "hints": [
+      "Cabeza",
+      "Rojo",
+      "Pompón"
+    ],
+    "impostorWords": [
+      "Jersey navideño",
+      "Bufanda",
+      "Corona"
+    ]
+  },
+  {
+    "word": "Trineo",
+    "hints": [
+      "Nieve",
+      "Volar",
+      "Renos"
+    ],
+    "impostorWords": [
+      "Carroza",
+      "Esquís",
+      "Carruaje"
+    ]
+  },
+  {
+    "word": "Muñeco de nieve",
+    "hints": [
+      "Invierno",
+      "Zanahoria",
+      "Frío"
+    ],
+    "impostorWords": [
+      "Bola de nieve",
+      "Iglú",
+      "Reno"
+    ]
+  },
+  {
+    "word": "Chimenea",
+    "hints": [
+      "Fuego",
+      "Calor",
+      "Salón"
+    ],
+    "impostorWords": [
+      "Estufa",
+      "Hoguera",
+      "Horno"
+    ]
+  },
+  {
+    "word": "Haba del roscón",
+    "hints": [
+      "Sorpresa",
+      "Pagar",
+      "Enero"
+    ],
+    "impostorWords": [
+      "Figurita del roscón",
+      "Corona de cartón",
+      "Roscón de Reyes"
+    ]
+  },
+  {
+    "word": "Figurita del roscón",
+    "hints": [
+      "Sorpresa",
+      "Suerte",
+      "Corona"
+    ],
+    "impostorWords": [
+      "Haba del roscón",
+      "Roscón de Reyes",
+      "Regalo"
+    ]
+  },
+  {
+    "word": "Cena de empresa",
+    "hints": [
+      "Trabajo",
+      "Diciembre",
+      "Compañeros"
+    ],
+    "impostorWords": [
+      "Nochebuena",
+      "Amigo invisible",
+      "Comida familiar"
+    ]
+  },
+  {
+    "word": "Mercadillo navideño",
+    "hints": [
+      "Puestos",
+      "Plaza",
+      "Comprar"
+    ],
+    "impostorWords": [
+      "Feria",
+      "Rastro",
+      "Centro comercial"
+    ]
+  }
+]
