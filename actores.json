@@ -1,0 +1,964 @@
+[
+  {
+    "word": "Leonardo DiCaprio",
+    "hints": [
+      "Actor",
+      "Óscar",
+      "Titanic"
+    ],
+    "impostorWords": [
+      "Brad Pitt",
+      "Matt Damon",
+      "Tom Cruise"
+    ]
+  },
+  {
+    "word": "Brad Pitt",
+    "hints": [
+      "Actor",
+      "Rubio",
+      "Hollywood"
+    ],
+    "impostorWords": [
+      "Leonardo DiCaprio",
+      "George Clooney",
+      "Tom Cruise"
+    ]
+  },
+  {
+    "word": "Tom Cruise",
+    "hints": [
+      "Actor",
+      "Acción",
+      "Riesgo"
+    ],
+    "impostorWords": [
+      "Keanu Reeves",
+      "Brad Pitt",
+      "Harrison Ford"
+    ]
+  },
+  {
+    "word": "Keanu Reeves",
+    "hints": [
+      "Actor",
+      "Acción",
+      "Barba"
+    ],
+    "impostorWords": [
+      "Tom Cruise",
+      "Johnny Depp",
+      "Christian Bale"
+    ]
+  },
+  {
+    "word": "Johnny Depp",
+    "hints": [
+      "Actor",
+      "Pirata",
+      "Sombrero"
+    ],
+    "impostorWords": [
+      "Orlando Bloom",
+      "Robert Downey Jr.",
+      "Keanu Reeves"
+    ]
+  },
+  {
+    "word": "Robert Downey Jr.",
+    "hints": [
+      "Actor",
+      "Armadura",
+      "Gafas"
+    ],
+    "impostorWords": [
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Mark Ruffalo"
+    ]
+  },
+  {
+    "word": "Chris Evans",
+    "hints": [
+      "Actor",
+      "Escudo",
+      "Superhéroe"
+    ],
+    "impostorWords": [
+      "Chris Hemsworth",
+      "Robert Downey Jr.",
+      "Chris Pratt"
+    ]
+  },
+  {
+    "word": "Chris Hemsworth",
+    "hints": [
+      "Actor",
+      "Martillo",
+      "Australiano"
+    ],
+    "impostorWords": [
+      "Chris Evans",
+      "Henry Cavill",
+      "Jason Momoa"
+    ]
+  },
+  {
+    "word": "Dwayne Johnson",
+    "hints": [
+      "Actor",
+      "Calvo",
+      "Músculos"
+    ],
+    "impostorWords": [
+      "Vin Diesel",
+      "Jason Statham",
+      "John Cena"
+    ]
+  },
+  {
+    "word": "Vin Diesel",
+    "hints": [
+      "Actor",
+      "Calvo",
+      "Coches"
+    ],
+    "impostorWords": [
+      "Dwayne Johnson",
+      "Jason Statham",
+      "Paul Walker"
+    ]
+  },
+  {
+    "word": "Jason Statham",
+    "hints": [
+      "Actor",
+      "Calvo",
+      "Británico"
+    ],
+    "impostorWords": [
+      "Vin Diesel",
+      "Dwayne Johnson",
+      "Bruce Willis"
+    ]
+  },
+  {
+    "word": "Will Smith",
+    "hints": [
+      "Actor",
+      "Príncipe",
+      "Comedia"
+    ],
+    "impostorWords": [
+      "Eddie Murphy",
+      "Denzel Washington",
+      "Jamie Foxx"
+    ]
+  },
+  {
+    "word": "Denzel Washington",
+    "hints": [
+      "Actor",
+      "Óscar",
+      "Drama"
+    ],
+    "impostorWords": [
+      "Morgan Freeman",
+      "Samuel L. Jackson",
+      "Will Smith"
+    ]
+  },
+  {
+    "word": "Morgan Freeman",
+    "hints": [
+      "Actor",
+      "Voz",
+      "Veterano"
+    ],
+    "impostorWords": [
+      "Samuel L. Jackson",
+      "Denzel Washington",
+      "Michael Caine"
+    ]
+  },
+  {
+    "word": "Samuel L. Jackson",
+    "hints": [
+      "Actor",
+      "Parche",
+      "Gafas"
+    ],
+    "impostorWords": [
+      "Morgan Freeman",
+      "Laurence Fishburne",
+      "Denzel Washington"
+    ]
+  },
+  {
+    "word": "Tom Hanks",
+    "hints": [
+      "Actor",
+      "Náufrago",
+      "Óscar"
+    ],
+    "impostorWords": [
+      "Steven Spielberg",
+      "Robin Williams",
+      "Harrison Ford"
+    ]
+  },
+  {
+    "word": "Harrison Ford",
+    "hints": [
+      "Actor",
+      "Látigo",
+      "Espacio"
+    ],
+    "impostorWords": [
+      "Mark Hamill",
+      "Tom Cruise",
+      "Sean Connery"
+    ]
+  },
+  {
+    "word": "Arnold Schwarzenegger",
+    "hints": [
+      "Actor",
+      "Músculos",
+      "Robot"
+    ],
+    "impostorWords": [
+      "Sylvester Stallone",
+      "Bruce Willis",
+      "Jean-Claude Van Damme"
+    ]
+  },
+  {
+    "word": "Sylvester Stallone",
+    "hints": [
+      "Actor",
+      "Boxeo",
+      "Acción"
+    ],
+    "impostorWords": [
+      "Arnold Schwarzenegger",
+      "Bruce Willis",
+      "Chuck Norris"
+    ]
+  },
+  {
+    "word": "Bruce Willis",
+    "hints": [
+      "Actor",
+      "Calvo",
+      "Rascacielos"
+    ],
+    "impostorWords": [
+      "Jason Statham",
+      "Sylvester Stallone",
+      "Nicolas Cage"
+    ]
+  },
+  {
+    "word": "Nicolas Cage",
+    "hints": [
+      "Actor",
+      "Memes",
+      "Tesoro"
+    ],
+    "impostorWords": [
+      "John Travolta",
+      "Keanu Reeves",
+      "Jim Carrey"
+    ]
+  },
+  {
+    "word": "Cillian Murphy",
+    "hints": [
+      "Actor",
+      "Irlandés",
+      "Ojos"
+    ],
+    "impostorWords": [
+      "Christian Bale",
+      "Tom Hardy",
+      "Robert Pattinson"
+    ]
+  },
+  {
+    "word": "Christian Bale",
+    "hints": [
+      "Actor",
+      "Murciélago",
+      "Transformación"
+    ],
+    "impostorWords": [
+      "Robert Pattinson",
+      "Ben Affleck",
+      "Cillian Murphy"
+    ]
+  },
+  {
+    "word": "Robert Pattinson",
+    "hints": [
+      "Actor",
+      "Vampiro",
+      "Murciélago"
+    ],
+    "impostorWords": [
+      "Christian Bale",
+      "Timothée Chalamet",
+      "Andrew Garfield"
+    ]
+  },
+  {
+    "word": "Timothée Chalamet",
+    "hints": [
+      "Actor",
+      "Joven",
+      "Desierto"
+    ],
+    "impostorWords": [
+      "Tom Holland",
+      "Austin Butler",
+      "Robert Pattinson"
+    ]
+  },
+  {
+    "word": "Tom Holland",
+    "hints": [
+      "Actor",
+      "Araña",
+      "Británico"
+    ],
+    "impostorWords": [
+      "Andrew Garfield",
+      "Tobey Maguire",
+      "Timothée Chalamet"
+    ]
+  },
+  {
+    "word": "Andrew Garfield",
+    "hints": [
+      "Actor",
+      "Araña",
+      "Británico"
+    ],
+    "impostorWords": [
+      "Tom Holland",
+      "Tobey Maguire",
+      "Eddie Redmayne"
+    ]
+  },
+  {
+    "word": "Ryan Gosling",
+    "hints": [
+      "Actor",
+      "Rubio",
+      "Muñeco"
+    ],
+    "impostorWords": [
+      "Ryan Reynolds",
+      "Brad Pitt",
+      "Jake Gyllenhaal"
+    ]
+  },
+  {
+    "word": "Ryan Reynolds",
+    "hints": [
+      "Actor",
+      "Traje rojo",
+      "Sarcasmo"
+    ],
+    "impostorWords": [
+      "Ryan Gosling",
+      "Hugh Jackman",
+      "Chris Pratt"
+    ]
+  },
+  {
+    "word": "Hugh Jackman",
+    "hints": [
+      "Actor",
+      "Garras",
+      "Australiano"
+    ],
+    "impostorWords": [
+      "Ryan Reynolds",
+      "Russell Crowe",
+      "Chris Hemsworth"
+    ]
+  },
+  {
+    "word": "Joaquin Phoenix",
+    "hints": [
+      "Actor",
+      "Payaso",
+      "Óscar"
+    ],
+    "impostorWords": [
+      "Heath Ledger",
+      "Jared Leto",
+      "Christian Bale"
+    ]
+  },
+  {
+    "word": "Pedro Pascal",
+    "hints": [
+      "Actor",
+      "Casco",
+      "Chileno"
+    ],
+    "impostorWords": [
+      "Oscar Isaac",
+      "Diego Luna",
+      "Antonio Banderas"
+    ]
+  },
+  {
+    "word": "Matt Damon",
+    "hints": [
+      "Actor",
+      "Marte",
+      "Espía"
+    ],
+    "impostorWords": [
+      "Ben Affleck",
+      "Mark Wahlberg",
+      "Leonardo DiCaprio"
+    ]
+  },
+  {
+    "word": "Ben Affleck",
+    "hints": [
+      "Actor",
+      "Director",
+      "Murciélago"
+    ],
+    "impostorWords": [
+      "Matt Damon",
+      "George Clooney",
+      "Christian Bale"
+    ]
+  },
+  {
+    "word": "Henry Cavill",
+    "hints": [
+      "Actor",
+      "Capa",
+      "Espada"
+    ],
+    "impostorWords": [
+      "Chris Hemsworth",
+      "Ben Affleck",
+      "Tom Welling"
+    ]
+  },
+  {
+    "word": "Jim Carrey",
+    "hints": [
+      "Actor",
+      "Muecas",
+      "Comedia"
+    ],
+    "impostorWords": [
+      "Adam Sandler",
+      "Eddie Murphy",
+      "Rowan Atkinson"
+    ]
+  },
+  {
+    "word": "Adam Sandler",
+    "hints": [
+      "Actor",
+      "Comedia",
+      "Chándal"
+    ],
+    "impostorWords": [
+      "Jim Carrey",
+      "Ben Stiller",
+      "Kevin James"
+    ]
+  },
+  {
+    "word": "Rowan Atkinson",
+    "hints": [
+      "Actor",
+      "Mudo",
+      "Osito"
+    ],
+    "impostorWords": [
+      "Jim Carrey",
+      "Charlie Chaplin",
+      "Hugh Laurie"
+    ]
+  },
+  {
+    "word": "Jackie Chan",
+    "hints": [
+      "Actor",
+      "Artes marciales",
+      "Acrobacias"
+    ],
+    "impostorWords": [
+      "Bruce Lee",
+      "Jet Li",
+      "Donnie Yen"
+    ]
+  },
+  {
+    "word": "Al Pacino",
+    "hints": [
+      "Actor",
+      "Mafia",
+      "Padrino"
+    ],
+    "impostorWords": [
+      "Robert De Niro",
+      "Marlon Brando",
+      "Joe Pesci"
+    ]
+  },
+  {
+    "word": "Robert De Niro",
+    "hints": [
+      "Actor",
+      "Mafia",
+      "Taxi"
+    ],
+    "impostorWords": [
+      "Al Pacino",
+      "Joe Pesci",
+      "Jack Nicholson"
+    ]
+  },
+  {
+    "word": "Jack Nicholson",
+    "hints": [
+      "Actor",
+      "Cejas",
+      "Sonrisa"
+    ],
+    "impostorWords": [
+      "Robert De Niro",
+      "Anthony Hopkins",
+      "Clint Eastwood"
+    ]
+  },
+  {
+    "word": "Clint Eastwood",
+    "hints": [
+      "Actor",
+      "Vaquero",
+      "Director"
+    ],
+    "impostorWords": [
+      "John Wayne",
+      "Harrison Ford",
+      "Jack Nicholson"
+    ]
+  },
+  {
+    "word": "Anthony Hopkins",
+    "hints": [
+      "Actor",
+      "Caníbal",
+      "Británico"
+    ],
+    "impostorWords": [
+      "Ian McKellen",
+      "Michael Caine",
+      "Jack Nicholson"
+    ]
+  },
+  {
+    "word": "Ian McKellen",
+    "hints": [
+      "Actor",
+      "Mago",
+      "Barba"
+    ],
+    "impostorWords": [
+      "Christopher Lee",
+      "Patrick Stewart",
+      "Anthony Hopkins"
+    ]
+  },
+  {
+    "word": "Scarlett Johansson",
+    "hints": [
+      "Actriz",
+      "Espía",
+      "Voz"
+    ],
+    "impostorWords": [
+      "Margot Robbie",
+      "Jennifer Lawrence",
+      "Elizabeth Olsen"
+    ]
+  },
+  {
+    "word": "Margot Robbie",
+    "hints": [
+      "Actriz",
+      "Rubia",
+      "Muñeca"
+    ],
+    "impostorWords": [
+      "Scarlett Johansson",
+      "Emma Stone",
+      "Jennifer Lawrence"
+    ]
+  },
+  {
+    "word": "Emma Stone",
+    "hints": [
+      "Actriz",
+      "Óscar",
+      "Pelirroja"
+    ],
+    "impostorWords": [
+      "Margot Robbie",
+      "Jennifer Lawrence",
+      "Amy Adams"
+    ]
+  },
+  {
+    "word": "Jennifer Lawrence",
+    "hints": [
+      "Actriz",
+      "Arco",
+      "Óscar"
+    ],
+    "impostorWords": [
+      "Emma Stone",
+      "Scarlett Johansson",
+      "Shailene Woodley"
+    ]
+  },
+  {
+    "word": "Angelina Jolie",
+    "hints": [
+      "Actriz",
+      "Labios",
+      "Acción"
+    ],
+    "impostorWords": [
+      "Jennifer Aniston",
+      "Charlize Theron",
+      "Salma Hayek"
+    ]
+  },
+  {
+    "word": "Jennifer Aniston",
+    "hints": [
+      "Actriz",
+      "Serie",
+      "Pelo"
+    ],
+    "impostorWords": [
+      "Courteney Cox",
+      "Angelina Jolie",
+      "Julia Roberts"
+    ]
+  },
+  {
+    "word": "Julia Roberts",
+    "hints": [
+      "Actriz",
+      "Sonrisa",
+      "Romántica"
+    ],
+    "impostorWords": [
+      "Sandra Bullock",
+      "Meryl Streep",
+      "Nicole Kidman"
+    ]
+  },
+  {
+    "word": "Meryl Streep",
+    "hints": [
+      "Actriz",
+      "Premios",
+      "Veterana"
+    ],
+    "impostorWords": [
+      "Julia Roberts",
+      "Nicole Kidman",
+      "Cate Blanchett"
+    ]
+  },
+  {
+    "word": "Emma Watson",
+    "hints": [
+      "Actriz",
+      "Varita",
+      "Británica"
+    ],
+    "impostorWords": [
+      "Daniel Radcliffe",
+      "Keira Knightley",
+      "Natalie Portman"
+    ]
+  },
+  {
+    "word": "Natalie Portman",
+    "hints": [
+      "Actriz",
+      "Cisne",
+      "Galaxia"
+    ],
+    "impostorWords": [
+      "Keira Knightley",
+      "Scarlett Johansson",
+      "Anne Hathaway"
+    ]
+  },
+  {
+    "word": "Anne Hathaway",
+    "hints": [
+      "Actriz",
+      "Princesa",
+      "Moda"
+    ],
+    "impostorWords": [
+      "Natalie Portman",
+      "Emily Blunt",
+      "Julia Roberts"
+    ]
+  },
+  {
+    "word": "Zendaya",
+    "hints": [
+      "Actriz",
+      "Joven",
+      "Cantante"
+    ],
+    "impostorWords": [
+      "Jenna Ortega",
+      "Timothée Chalamet",
+      "Anya Taylor-Joy"
+    ]
+  },
+  {
+    "word": "Jenna Ortega",
+    "hints": [
+      "Actriz",
+      "Trenzas",
+      "Oscuro"
+    ],
+    "impostorWords": [
+      "Zendaya",
+      "Millie Bobby Brown",
+      "Winona Ryder"
+    ]
+  },
+  {
+    "word": "Antonio Banderas",
+    "hints": [
+      "Actor",
+      "Málaga",
+      "Zorro"
+    ],
+    "impostorWords": [
+      "Javier Bardem",
+      "Penélope Cruz",
+      "Pedro Pascal"
+    ]
+  },
+  {
+    "word": "Javier Bardem",
+    "hints": [
+      "Actor",
+      "Óscar",
+      "Villano"
+    ],
+    "impostorWords": [
+      "Antonio Banderas",
+      "Luis Tosar",
+      "Penélope Cruz"
+    ]
+  },
+  {
+    "word": "Penélope Cruz",
+    "hints": [
+      "Actriz",
+      "Óscar",
+      "Madrid"
+    ],
+    "impostorWords": [
+      "Salma Hayek",
+      "Paz Vega",
+      "Javier Bardem"
+    ]
+  },
+  {
+    "word": "Mario Casas",
+    "hints": [
+      "Actor",
+      "Moto",
+      "Coruña"
+    ],
+    "impostorWords": [
+      "Óscar Casas",
+      "Miguel Herrán",
+      "Hugo Silva"
+    ]
+  },
+  {
+    "word": "Luis Tosar",
+    "hints": [
+      "Actor",
+      "Cejas",
+      "Gallego"
+    ],
+    "impostorWords": [
+      "Javier Bardem",
+      "Eduard Fernández",
+      "Karra Elejalde"
+    ]
+  },
+  {
+    "word": "Santiago Segura",
+    "hints": [
+      "Actor",
+      "Gafas",
+      "Director"
+    ],
+    "impostorWords": [
+      "José Mota",
+      "Florentino Fernández",
+      "Dani Rovira"
+    ]
+  },
+  {
+    "word": "Dani Rovira",
+    "hints": [
+      "Actor",
+      "Monólogo",
+      "Málaga"
+    ],
+    "impostorWords": [
+      "Berto Romero",
+      "Santiago Segura",
+      "Ernesto Sevilla"
+    ]
+  },
+  {
+    "word": "Úrsula Corberó",
+    "hints": [
+      "Actriz",
+      "Atraco",
+      "Catalana"
+    ],
+    "impostorWords": [
+      "Ester Expósito",
+      "Blanca Suárez",
+      "Alba Flores"
+    ]
+  },
+  {
+    "word": "Ester Expósito",
+    "hints": [
+      "Actriz",
+      "Élite",
+      "Rubia"
+    ],
+    "impostorWords": [
+      "Úrsula Corberó",
+      "Blanca Suárez",
+      "María Pedraza"
+    ]
+  },
+  {
+    "word": "Blanca Suárez",
+    "hints": [
+      "Actriz",
+      "Internado",
+      "Madrid"
+    ],
+    "impostorWords": [
+      "Úrsula Corberó",
+      "Ester Expósito",
+      "Belén Cuesta"
+    ]
+  },
+  {
+    "word": "Paco León",
+    "hints": [
+      "Actor",
+      "Sevilla",
+      "Comedia"
+    ],
+    "impostorWords": [
+      "Eduardo Casanova",
+      "Dani Rovira",
+      "Berto Romero"
+    ]
+  },
+  {
+    "word": "Belén Rueda",
+    "hints": [
+      "Actriz",
+      "Suspense",
+      "Rubia"
+    ],
+    "impostorWords": [
+      "Maribel Verdú",
+      "Carmen Machi",
+      "Najwa Nimri"
+    ]
+  },
+  {
+    "word": "Carmen Machi",
+    "hints": [
+      "Actriz",
+      "Comedia",
+      "Barrio"
+    ],
+    "impostorWords": [
+      "Yolanda Ramos",
+      "Belén Cuesta",
+      "Rossy de Palma"
+    ]
+  },
+  {
+    "word": "Jaime Lorente",
+    "hints": [
+      "Actor",
+      "Risa",
+      "Murcia"
+    ],
+    "impostorWords": [
+      "Miguel Herrán",
+      "Álvaro Morte",
+      "Mario Casas"
+    ]
+  },
+  {
+    "word": "Álvaro Morte",
+    "hints": [
+      "Actor",
+      "Gafas",
+      "Profesor"
+    ],
+    "impostorWords": [
+      "Pedro Alonso",
+      "Jaime Lorente",
+      "Javier Gutiérrez"
+    ]
+  },
+  {
+    "word": "Javier Gutiérrez",
+    "hints": [
+      "Actor",
+      "Goya",
+      "Baloncesto"
+    ],
+    "impostorWords": [
+      "Luis Tosar",
+      "Antonio de la Torre",
+      "Karra Elejalde"
+    ]
+  }
+]
